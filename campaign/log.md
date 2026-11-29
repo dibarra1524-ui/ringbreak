@@ -29,3 +29,6 @@
 - 2026-11-28 | naya-tiktok | seed 177 | neoncity | hook: When you grow in silence but the camera sees everything | lyric: Nobody but this camera
 - 2026-11-28 | naya-instagram | seed 182 | nebula | hook: POV: you finally outgrow what kept you small | lyric: I might hit record
 - 2026-11-28 | iceberg-tiktok | seed 184 | ringplanet | hook: Count to 3 | lyric: none
+- 2026-11-29 | naya-tiktok | seed 196 | ringplanet | hook: POV: documenting rock bottom because one day it'll be the before | lyric: What do I do / to outgrow you?
+- 2026-11-29 | naya-instagram | seed 199 | ringplanet | hook: For the version of me that kept going when nobody was watching | lyric: Nobody got me
+- 2026-11-29 | iceberg-tiktok | seed 201 | ringplanet | hook: This should not be possible | lyric: none
