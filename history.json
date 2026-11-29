@@ -21,9 +21,9 @@
     "media_reel_avg_watch_time": 13091,
     "media_reel_skip_rate": 0.278
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.7164,
-   "lift": 1.7262
+   "lift": 1.7289
   },
   {
    "n": 2,
@@ -46,7 +46,7 @@
     "media_reel_avg_watch_time": 11007,
     "media_reel_skip_rate": 0.388
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 8.221,
    "lift": -1.8898
   },
@@ -89,7 +89,7 @@
     "media_reel_avg_watch_time": 8186,
     "media_reel_skip_rate": 0.429
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 7.2884,
    "lift": -2.9117
   },
@@ -132,7 +132,7 @@
     "media_reel_avg_watch_time": 11608,
     "media_reel_skip_rate": 0.353
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 8.2262,
    "lift": -2.0166
   },
@@ -166,18 +166,18 @@
    "media_id": "17970100110233356",
    "posted_at": "2026-11-15T17:44:52+0000",
    "metrics": {
-    "media_views": 446,
-    "media_reach": 350,
+    "media_views": 447,
+    "media_reach": 351,
     "media_like_count": 4,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 11054,
-    "media_reel_skip_rate": 0.319
+    "media_reel_avg_watch_time": 11024,
+    "media_reel_skip_rate": 0.321
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 8.7942,
-   "lift": -1.4718
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 8.7889,
+   "lift": -1.4771
   },
   {
    "n": 6,
@@ -218,7 +218,7 @@
     "media_reel_avg_watch_time": 50707,
     "media_reel_skip_rate": 0.353
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.7233,
    "lift": 0.4805
   },
@@ -261,7 +261,7 @@
     "media_reel_avg_watch_time": 11825,
     "media_reel_skip_rate": 0.315
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.2893,
    "lift": 0.1125
   },
@@ -304,7 +304,7 @@
     "media_reel_avg_watch_time": 11857,
     "media_reel_skip_rate": 0.287
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 8.3131,
    "lift": -1.9762
   },
@@ -347,7 +347,7 @@
     "media_reel_avg_watch_time": 10683,
     "media_reel_skip_rate": 0.33
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.1108,
    "lift": -0.1553
   },
@@ -390,7 +390,7 @@
     "media_reel_avg_watch_time": 12710,
     "media_reel_skip_rate": 0.283
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.3362,
    "lift": 0.2254
   },
@@ -433,7 +433,7 @@
     "media_reel_avg_watch_time": 10471,
     "media_reel_skip_rate": 0.332
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 9.1862,
    "lift": -1.0799
   },
@@ -476,7 +476,7 @@
     "media_reel_avg_watch_time": 13342,
     "media_reel_skip_rate": 0.255
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.4507,
    "lift": 0.4024
   },
@@ -519,7 +519,7 @@
     "media_reel_avg_watch_time": 11900,
     "media_reel_skip_rate": 0.281
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 13.1865,
    "lift": 3.0097
   },
@@ -562,7 +562,7 @@
     "media_reel_avg_watch_time": 11444,
     "media_reel_skip_rate": 0.296
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.2428,
    "lift": 0.0427
   },
@@ -605,7 +605,7 @@
     "media_reel_avg_watch_time": 9290,
     "media_reel_skip_rate": 0.362
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 11.8339,
    "lift": 1.5678
   },
@@ -648,7 +648,7 @@
     "media_reel_avg_watch_time": 10420,
     "media_reel_skip_rate": 0.354
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.3237,
    "lift": 0.0577
   },
@@ -691,7 +691,7 @@
     "media_reel_avg_watch_time": 9517,
     "media_reel_skip_rate": 0.422
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 7.4356,
    "lift": -2.8709
   },
@@ -731,12 +731,12 @@
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 11182,
+    "media_reel_avg_watch_time": 11181,
     "media_reel_skip_rate": 0.27
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 12.4098,
-   "lift": 2.233
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 12.4097,
+   "lift": 2.2329
   },
   {
    "n": 19,
@@ -777,7 +777,7 @@
     "media_reel_avg_watch_time": 9287,
     "media_reel_skip_rate": 0.383
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 7.5333,
    "lift": -2.7967
   },
@@ -849,7 +849,7 @@
     "media_reel_avg_watch_time": 9408,
     "media_reel_skip_rate": 0.361
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 9.9858,
    "lift": -0.3442
   },
@@ -892,9 +892,9 @@
     "media_reel_avg_watch_time": 11385,
     "media_reel_skip_rate": 0.313
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.3513,
-   "lift": 0.1085
+   "lift": 0.068
   },
   {
    "n": 23,
@@ -935,9 +935,9 @@
     "media_reel_avg_watch_time": 8751,
     "media_reel_skip_rate": 0.5
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 7.4825,
-   "lift": -2.855
+   "lift": -2.8688
   },
   {
    "n": 24,
@@ -978,9 +978,9 @@
     "media_reel_avg_watch_time": 12376,
     "media_reel_skip_rate": 0.295
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.904,
-   "lift": 0.6612
+   "lift": 0.6207
   },
   {
    "n": 25,
@@ -1018,12 +1018,12 @@
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 8244,
+    "media_reel_avg_watch_time": 8225,
     "media_reel_skip_rate": 0.504
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 8.2441,
-   "lift": -2.0392
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 8.2422,
+   "lift": -2.0815
   },
   {
    "n": 26,
@@ -1064,9 +1064,9 @@
     "media_reel_avg_watch_time": 11399,
     "media_reel_skip_rate": 0.313
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 10.4526,
-   "lift": 0.4668
+   "lift": 0.2979
   },
   {
    "n": 27,
@@ -1107,9 +1107,9 @@
     "media_reel_avg_watch_time": 9976,
     "media_reel_skip_rate": 0.35
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 9.9755,
-   "lift": -0.1792
+   "lift": -0.3482
   },
   {
    "n": 28,
@@ -1141,18 +1141,18 @@
    "media_id": "18122123267094414",
    "posted_at": "2026-11-27T02:46:18+0000",
    "metrics": {
-    "media_views": 2527,
-    "media_reach": 2009,
+    "media_views": 2529,
+    "media_reach": 2010,
     "media_like_count": 11,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 11250,
+    "media_reel_avg_watch_time": 11255,
     "media_reel_skip_rate": 0.33
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 10.409,
-   "lift": 0.4335
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 10.4102,
+   "lift": 0.4295
   },
   {
    "n": 29,
@@ -1193,9 +1193,9 @@
     "media_reel_avg_watch_time": 8107,
     "media_reel_skip_rate": 0.366
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
+   "metrics_at": "2026-11-29T17:43:34+00:00",
    "score": 7.3466,
-   "lift": -2.822
+   "lift": -3.0047
   },
   {
    "n": 30,
@@ -1227,18 +1227,18 @@
    "media_id": "18119426906593305",
    "posted_at": "2026-11-28T02:45:34+0000",
    "metrics": {
-    "media_views": 31323,
-    "media_reach": 25455,
+    "media_views": 31386,
+    "media_reach": 25522,
     "media_like_count": 140,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 3,
-    "media_reel_avg_watch_time": 11264,
+    "media_reel_avg_watch_time": 11256,
     "media_reel_skip_rate": 0.294
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 13.0119,
-   "lift": 3.0364
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 13.0128,
+   "lift": 3.0321
   },
   {
    "n": 31,
@@ -1270,18 +1270,18 @@
    "media_id": "18169509265491182",
    "posted_at": "2026-11-28T17:46:22+0000",
    "metrics": {
-    "media_views": 469,
-    "media_reach": 398,
+    "media_views": 473,
+    "media_reach": 401,
     "media_like_count": 2,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 9113,
-    "media_reel_skip_rate": 0.42
+    "media_reel_avg_watch_time": 9076,
+    "media_reel_skip_rate": 0.422
    },
-   "metrics_at": "2026-11-29T02:43:40+00:00",
-   "score": 8.3306,
-   "lift": -1.8379
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 8.3305,
+   "lift": -2.0208
   },
   {
    "n": 32,
@@ -1311,7 +1311,49 @@
    },
    "file": "videos/032-crusher-seed195-rot4.mp4",
    "media_id": "17921154432533497",
-   "posted_at": "2026-11-29T02:45:54+00:00"
+   "posted_at": "2026-11-29T02:45:37+0000",
+   "metrics": {
+    "media_views": 5642,
+    "media_reach": 4850,
+    "media_like_count": 13,
+    "media_comments_count": 0,
+    "media_shares": 0,
+    "media_saved": 1,
+    "media_reel_avg_watch_time": 8985,
+    "media_reel_skip_rate": 0.35
+   },
+   "metrics_at": "2026-11-29T17:43:34+00:00",
+   "score": 10.912,
+   "lift": 0.7486
+  },
+  {
+   "n": 33,
+   "seed": 203,
+   "rot": 5,
+   "recipe": {
+    "arena": "pent",
+    "spin": -1,
+    "angle": 45,
+    "palette": "fire",
+    "bg": "ballpark",
+    "fx": "glow",
+    "ball": "solid",
+    "ball_r": 10.5,
+    "mult": 8,
+    "shake": 0,
+    "counter": 0,
+    "sound": "classic",
+    "field": "pulse",
+    "pegs": "none",
+    "bounce": "normal",
+    "hook": 5,
+    "ask": 4,
+    "force": 0.9,
+    "pull": 2.53,
+    "assist": 1.48
+   },
+   "file": "videos/033-crusher-seed203-rot5.mp4",
+   "media_id": null
   }
  ]
 }
