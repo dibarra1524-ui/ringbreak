@@ -32,3 +32,6 @@
 - 2026-11-29 | naya-tiktok | seed 196 | ringplanet | hook: POV: documenting rock bottom because one day it'll be the before | lyric: What do I do / to outgrow you?
 - 2026-11-29 | naya-instagram | seed 199 | ringplanet | hook: For the version of me that kept going when nobody was watching | lyric: Nobody got me
 - 2026-11-29 | iceberg-tiktok | seed 201 | ringplanet | hook: This should not be possible | lyric: none
+- 2026-11-30 | naya-tiktok | seed 214 | hangar | hook: Rock bottom looks different when you know it's only the beginning | lyric: Good things ignored / Tend to want more
+- 2026-11-30 | naya-instagram | seed 215 | hangar | hook: Nobody saw the beginning of my glow-up | lyric: When I have more / It's less of you
+- 2026-11-30 | iceberg-tiktok | seed 216 | hangar | hook: Watch the ring | lyric: none
