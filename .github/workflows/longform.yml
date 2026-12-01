@@ -1,0 +1,33 @@
+name: longform relax video
+on:
+  schedule:
+    - cron: '17 10 * * 0'      # Sundays 3:17 am Phoenix
+  workflow_dispatch:
+    inputs:
+      minutes: {description: 'length in minutes', default: '60'}
+      loops: {description: 'different loops', default: '12'}
+permissions:
+  contents: write
+concurrency: {group: longform, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -q pymunk opencv-python-headless numpy pillow
+      - name: render
+        run: |
+          D=$(date -u +%F)
+          python3 longform.py --loops "${{ github.event.inputs.loops || '12' }}" --minutes "${{ github.event.inputs.minutes || '60' }}" --out "longform/relax_$D.mp4"
+          echo "D=$D" >> $GITHUB_ENV
+      - name: publish as a release (video too big for the repo)
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release create "longform-$D" "longform/relax_$D.mp4" "longform/relax_$D.mp4.json" --title "Relax loop $D" --notes "Built by longform.py"
+          git config user.name Claude && git config user.email noreply@anthropic.com
+          cp "longform/relax_$D.mp4.json" "longform/relax_$D.json" && git add state.json "longform/relax_$D.json"
+          git commit -m "Longform $D (seeds reserved)" && git pull --rebase origin main && git push origin main

@@ -3,3 +3,5 @@ _video.mp4
 _audio.wav
 __pycache__/
 metrics.json
+longform/*.mp4
+longform/*.mp4.json
