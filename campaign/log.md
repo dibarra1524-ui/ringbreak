@@ -35,3 +35,6 @@
 - 2026-11-30 | naya-tiktok | seed 214 | hangar | hook: Rock bottom looks different when you know it's only the beginning | lyric: Good things ignored / Tend to want more
 - 2026-11-30 | naya-instagram | seed 215 | hangar | hook: Nobody saw the beginning of my glow-up | lyric: When I have more / It's less of you
 - 2026-11-30 | iceberg-tiktok | seed 216 | hangar | hook: Watch the ring | lyric: none
+- 2026-12-01 | naya-tiktok | seed 229 | hangar | hook: For anyone quietly rebuilding their life | lyric: Nobody but this camera
+- 2026-12-01 | naya-instagram | seed 231 | hangar | hook: When you grow in silence but the camera sees everything | lyric: I might hit record
+- 2026-12-01 | iceberg-tiktok | seed 233 | hangar | hook: Wait for it... | lyric: none
