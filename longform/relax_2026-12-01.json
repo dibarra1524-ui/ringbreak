@@ -1,0 +1,66 @@
+{
+ "file": "longform/relax_2026-12-01.mp4",
+ "seconds": 3520,
+ "loops": [
+  {
+   "seed": 236,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 240,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 241,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 242,
+   "bg": "ringplanet",
+   "repeats": 11
+  },
+  {
+   "seed": 244,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 250,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 251,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 252,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 254,
+   "bg": "ringplanet",
+   "repeats": 11
+  },
+  {
+   "seed": 256,
+   "bg": "twinsuns",
+   "repeats": 11
+  },
+  {
+   "seed": 257,
+   "bg": "ringplanet",
+   "repeats": 11
+  },
+  {
+   "seed": 258,
+   "bg": "ringplanet",
+   "repeats": 11
+  }
+ ]
+}
