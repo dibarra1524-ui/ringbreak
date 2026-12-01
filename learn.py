@@ -32,6 +32,10 @@ CAPTIONS = [
     "Which color wave is your favorite?",
     "Loop it. You won't find the cut.",
     "Guess how many balls before it breaks.",
+    # 12/2026 test hooks (number + payoff style, like the 13K "1. 8. 64. Then chaos.")
+    "One ball. {m}x every crush.",
+    "It multiplies until the ring gives up.",
+    "Don't blink at the end.",
 ]
 ASKS = [
     "How many balls do you think made it out?",
@@ -63,13 +67,39 @@ TRAITS = {
     'hook':    list(range(len(CAPTIONS))),
     'ask':     list(range(len(ASKS))),
 }
+TRAITS_ALL = TRAITS
+# ------------------------------------------------------------------ 12/2026 reset: build only from what won
+# From PLAYBOOK_DATA.md (36 posts, 6 over 10K). Everything is locked to the winning options; ONE trait at a
+# time (TEST_TRAIT) is allowed extra options so each change can actually be measured.
+LOCK = {
+    'arena':   ['pent', 'hex', 'oct', 'square'],
+    'spin':    [-1],
+    'angle':   [0, 90],
+    'palette': ['pastel', 'candy', 'fire', 'neon', 'ice'],
+    'bg':      ['hangar', 'ballpark', 'twinsuns', 'ringplanet'],
+    'fx':      ['trail', 'glow'],
+    'ball':    ['hollow', 'shine'],
+    'ball_r':  [10.5, 9.0],
+    'mult':    [8, 10],
+    'sound':   ['classic'],
+    'field':   ['pull'],
+    'pegs':    ['none'],
+    'bounce':  ['normal'],
+    'hook':    [7, 12, 13, 5, 0],
+    'ask':     [0],                    # comment questions got zero comments; no longer shown
+}
+TEST_TRAIT = 'hook'                     # the one thing being tested this week
+TEST_EXTRA = {'hook': [14, 15, 16]}     # new options for it (winning options stay in the mix)
+TRAITS = {k: (LOCK.get(k, v) + TEST_EXTRA.get(k, []) if k == TEST_TRAIT else LOCK.get(k, v))
+          for k, v in TRAITS_ALL.items()}
 VISUAL = [k for k in TRAITS if k not in ('hook', 'ask')]
 CLASSIC = {'arena': 'circle', 'spin': 0, 'angle': 0, 'palette': 'neon', 'bg': 'black', 'fx': 'none',
            'ball': 'solid', 'ball_r': 9.0, 'mult': 8, 'shake': 0, 'counter': 0, 'sound': 'classic',
            'field': 'pull', 'pegs': 'none', 'bounce': 'normal'}
 # Continuous physics knobs. Every video gets fresh values; over time they drift toward the values of
 # posts that scored above their neighbours (a simple cross-entropy / evolution strategy).
-GENES = {'force': (0.5, 1.8, 1.0),     # strength of the field (gravity, swirl, pulse)
+GENES = {'force': (0.75, 1.0, 0.88),   # all six 10K+ posts were 0.79-0.98 (was 0.5-1.8)
+             # strength of the field (gravity, swirl, pulse)
          'pull': (1.3, 3.0, 2.0),      # pull toward the centre
          'assist': (0.9, 2.2, 1.4)}    # how hard the jaws suck balls in right before a slam
 NOVELTY = 0.6      # bonus (in noise units) for options the formula has barely tried - new inventions get airtime
@@ -245,7 +275,7 @@ def caption_for(r):
     m = r.get('mult', 8)
     about = "A satisfying physics simulation made entirely with code. New loop twice a day."
     tags = "#oddlysatisfying #satisfying #physicssimulation #simulation #loop"   # Instagram allows 5
-    return "\n\n".join([CAPTIONS[r['hook']].format(m=m, mm=m * m), ASKS[r['ask']], about, tags])
+    return "\n\n".join([CAPTIONS[r['hook']].format(m=m, mm=m * m), about, tags])   # no comment question
 
 
 def look(r):
