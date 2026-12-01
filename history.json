@@ -21,7 +21,7 @@
     "media_reel_avg_watch_time": 13091,
     "media_reel_skip_rate": 0.278
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.7164,
    "lift": 1.7289
   },
@@ -46,7 +46,7 @@
     "media_reel_avg_watch_time": 11007,
     "media_reel_skip_rate": 0.388
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.221,
    "lift": -1.8898
   },
@@ -89,7 +89,7 @@
     "media_reel_avg_watch_time": 8186,
     "media_reel_skip_rate": 0.429
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 7.2884,
    "lift": -2.9117
   },
@@ -132,7 +132,7 @@
     "media_reel_avg_watch_time": 11608,
     "media_reel_skip_rate": 0.353
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.2262,
    "lift": -2.0166
   },
@@ -175,7 +175,7 @@
     "media_reel_avg_watch_time": 11024,
     "media_reel_skip_rate": 0.321
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.7889,
    "lift": -1.4771
   },
@@ -218,7 +218,7 @@
     "media_reel_avg_watch_time": 50707,
     "media_reel_skip_rate": 0.353
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.7233,
    "lift": 0.4805
   },
@@ -261,7 +261,7 @@
     "media_reel_avg_watch_time": 11825,
     "media_reel_skip_rate": 0.315
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.2893,
    "lift": 0.1125
   },
@@ -304,7 +304,7 @@
     "media_reel_avg_watch_time": 11857,
     "media_reel_skip_rate": 0.287
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.3131,
    "lift": -1.9762
   },
@@ -347,7 +347,7 @@
     "media_reel_avg_watch_time": 10683,
     "media_reel_skip_rate": 0.33
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.1108,
    "lift": -0.1553
   },
@@ -390,7 +390,7 @@
     "media_reel_avg_watch_time": 12710,
     "media_reel_skip_rate": 0.283
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.3362,
    "lift": 0.2254
   },
@@ -433,7 +433,7 @@
     "media_reel_avg_watch_time": 10471,
     "media_reel_skip_rate": 0.332
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 9.1862,
    "lift": -1.0799
   },
@@ -476,7 +476,7 @@
     "media_reel_avg_watch_time": 13342,
     "media_reel_skip_rate": 0.255
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.4507,
    "lift": 0.4024
   },
@@ -512,16 +512,16 @@
    "metrics": {
     "media_views": 33919,
     "media_reach": 26709,
-    "media_like_count": 147,
+    "media_like_count": 146,
     "media_comments_count": 0,
     "media_shares": 1,
     "media_saved": 5,
     "media_reel_avg_watch_time": 11899,
     "media_reel_skip_rate": 0.281
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
-   "score": 13.1864,
-   "lift": 3.0096
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 13.1857,
+   "lift": 3.0089
   },
   {
    "n": 14,
@@ -562,7 +562,7 @@
     "media_reel_avg_watch_time": 11444,
     "media_reel_skip_rate": 0.296
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.2428,
    "lift": 0.0427
   },
@@ -605,7 +605,7 @@
     "media_reel_avg_watch_time": 9290,
     "media_reel_skip_rate": 0.362
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 11.834,
    "lift": 1.5679
   },
@@ -648,7 +648,7 @@
     "media_reel_avg_watch_time": 10420,
     "media_reel_skip_rate": 0.354
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.3237,
    "lift": 0.0577
   },
@@ -691,7 +691,7 @@
     "media_reel_avg_watch_time": 9517,
     "media_reel_skip_rate": 0.422
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 7.4356,
    "lift": -2.8709
   },
@@ -734,7 +734,7 @@
     "media_reel_avg_watch_time": 11181,
     "media_reel_skip_rate": 0.27
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 12.4097,
    "lift": 2.2329
   },
@@ -777,7 +777,7 @@
     "media_reel_avg_watch_time": 9287,
     "media_reel_skip_rate": 0.383
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 7.5333,
    "lift": -2.7967
   },
@@ -849,7 +849,7 @@
     "media_reel_avg_watch_time": 9408,
     "media_reel_skip_rate": 0.361
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 9.9858,
    "lift": -0.3442
   },
@@ -892,7 +892,7 @@
     "media_reel_avg_watch_time": 11385,
     "media_reel_skip_rate": 0.313
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.3513,
    "lift": 0.068
   },
@@ -935,7 +935,7 @@
     "media_reel_avg_watch_time": 8751,
     "media_reel_skip_rate": 0.5
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 7.4825,
    "lift": -2.8982
   },
@@ -978,7 +978,7 @@
     "media_reel_avg_watch_time": 12376,
     "media_reel_skip_rate": 0.295
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.904,
    "lift": 0.6207
   },
@@ -1021,7 +1021,7 @@
     "media_reel_avg_watch_time": 8225,
     "media_reel_skip_rate": 0.504
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.2422,
    "lift": -2.0411
   },
@@ -1064,9 +1064,9 @@
     "media_reel_avg_watch_time": 11399,
     "media_reel_skip_rate": 0.313
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.4526,
-   "lift": 0.4123
+   "lift": 0.4396
   },
   {
    "n": 27,
@@ -1107,9 +1107,9 @@
     "media_reel_avg_watch_time": 9976,
     "media_reel_skip_rate": 0.35
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 9.9755,
-   "lift": -0.2065
+   "lift": -0.0648
   },
   {
    "n": 28,
@@ -1150,9 +1150,9 @@
     "media_reel_avg_watch_time": 11250,
     "media_reel_skip_rate": 0.33
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.4101,
-   "lift": 0.4243
+   "lift": 0.4294
   },
   {
    "n": 29,
@@ -1193,9 +1193,9 @@
     "media_reel_avg_watch_time": 8107,
     "media_reel_skip_rate": 0.366
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 7.3466,
-   "lift": -2.8492
+   "lift": -2.6937
   },
   {
    "n": 30,
@@ -1227,18 +1227,18 @@
    "media_id": "18119426906593305",
    "posted_at": "2026-11-28T02:45:34+0000",
    "metrics": {
-    "media_views": 31445,
-    "media_reach": 25576,
+    "media_views": 31502,
+    "media_reach": 25627,
     "media_like_count": 140,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 3,
-    "media_reel_avg_watch_time": 11249,
+    "media_reel_avg_watch_time": 11246,
     "media_reel_skip_rate": 0.294
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
-   "score": 13.0138,
-   "lift": 3.028
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 13.0151,
+   "lift": 3.0344
   },
   {
    "n": 31,
@@ -1279,9 +1279,9 @@
     "media_reel_avg_watch_time": 9056,
     "media_reel_skip_rate": 0.423
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 8.3284,
-   "lift": -1.8674
+   "lift": -1.7119
   },
   {
    "n": 32,
@@ -1313,18 +1313,18 @@
    "media_id": "17921154432533497",
    "posted_at": "2026-11-29T02:45:37+0000",
    "metrics": {
-    "media_views": 5799,
-    "media_reach": 5003,
+    "media_views": 5801,
+    "media_reach": 5005,
     "media_like_count": 16,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 1,
-    "media_reel_avg_watch_time": 8974,
+    "media_reel_avg_watch_time": 8971,
     "media_reel_skip_rate": 0.349
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
-   "score": 10.9512,
-   "lift": 0.9109
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 10.9513,
+   "lift": 0.9434
   },
   {
    "n": 33,
@@ -1356,18 +1356,18 @@
    "media_id": "17958250644295453",
    "posted_at": "2026-11-29T17:46:22+0000",
    "metrics": {
-    "media_views": 15407,
+    "media_views": 15415,
     "media_reach": 12847,
     "media_like_count": 127,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 1,
-    "media_reel_avg_watch_time": 10591,
+    "media_reel_avg_watch_time": 10589,
     "media_reel_skip_rate": 0.307
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
-   "score": 12.3003,
-   "lift": 2.2924
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 12.3005,
+   "lift": 2.325
   },
   {
    "n": 34,
@@ -1408,9 +1408,9 @@
     "media_reel_avg_watch_time": 12041,
     "media_reel_skip_rate": 0.3
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
+   "metrics_at": "2026-12-01T17:42:40+00:00",
    "score": 10.0403,
-   "lift": -0.3698
+   "lift": -0.1525
   },
   {
    "n": 35,
@@ -1442,18 +1442,18 @@
    "media_id": "18084963572370161",
    "posted_at": "2026-11-30T17:46:23+0000",
    "metrics": {
-    "media_views": 201,
-    "media_reach": 178,
+    "media_views": 208,
+    "media_reach": 180,
     "media_like_count": 1,
     "media_comments_count": 0,
     "media_shares": 0,
     "media_saved": 0,
-    "media_reel_avg_watch_time": 9099,
+    "media_reel_avg_watch_time": 9059,
     "media_reel_skip_rate": 0.307
    },
-   "metrics_at": "2026-12-01T02:43:58+00:00",
-   "score": 7.7285,
-   "lift": -2.4967
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 7.7544,
+   "lift": -2.2859
   },
   {
    "n": 36,
@@ -1483,7 +1483,49 @@
    },
    "file": "videos/036-crusher-seed225-rot8.mp4",
    "media_id": "18100093301137325",
-   "posted_at": "2026-12-01T02:45:46+00:00"
+   "posted_at": "2026-12-01T02:45:33+0000",
+   "metrics": {
+    "media_views": 178,
+    "media_reach": 144,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_shares": 0,
+    "media_saved": 0,
+    "media_reel_avg_watch_time": 9410,
+    "media_reel_skip_rate": 0.45
+   },
+   "metrics_at": "2026-12-01T17:42:40+00:00",
+   "score": 7.3688,
+   "lift": -2.8564
+  },
+  {
+   "n": 37,
+   "seed": 234,
+   "rot": 0,
+   "recipe": {
+    "arena": "oct",
+    "spin": -1,
+    "angle": 90,
+    "palette": "fire",
+    "bg": "ballpark",
+    "fx": "trail",
+    "ball": "hollow",
+    "ball_r": 7.5,
+    "mult": 8,
+    "shake": 0,
+    "counter": 0,
+    "sound": "classic",
+    "field": "pull",
+    "pegs": "none",
+    "bounce": "normal",
+    "hook": 7,
+    "ask": 2,
+    "force": 0.82,
+    "pull": 2.35,
+    "assist": 1.42
+   },
+   "file": "videos/037-crusher-seed234-rot0.mp4",
+   "media_id": null
   }
  ]
 }
