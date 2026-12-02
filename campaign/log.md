@@ -38,3 +38,8 @@
 - 2026-12-01 | naya-tiktok | seed 229 | hangar | hook: For anyone quietly rebuilding their life | lyric: Nobody but this camera
 - 2026-12-01 | naya-instagram | seed 231 | hangar | hook: When you grow in silence but the camera sees everything | lyric: I might hit record
 - 2026-12-01 | iceberg-tiktok | seed 233 | hangar | hook: Wait for it... | lyric: none
+- 2026-12-02 | naya-tiktok | seed 260 | ringplanet | hook: POV: you finally outgrow what kept you small | lyric: Nobody got me
+- 2026-12-02 | naya-instagram | seed 261 | ringplanet | hook: POV: documenting rock bottom because one day it'll be the before | lyric: Nobody but this camera
+- 2026-12-02 | iceberg-tiktok | seed 266 | ringplanet | hook: Physics said no | lyric: none
+- 2026-12-02 | kiiras-tiktok | seed 269 | hangar | hook: Wait for the ring | lyric: none
+- 2026-12-02 | kiiras-instagram | seed 273 | hangar | hook: Don't blink | lyric: none
