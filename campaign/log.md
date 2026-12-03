@@ -43,3 +43,8 @@
 - 2026-12-02 | iceberg-tiktok | seed 266 | ringplanet | hook: Physics said no | lyric: none
 - 2026-12-02 | kiiras-tiktok | seed 269 | hangar | hook: Wait for the ring | lyric: none
 - 2026-12-02 | kiiras-instagram | seed 273 | hangar | hook: Don't blink | lyric: none
+- 2026-12-03 | naya-tiktok | seed 275 | hangar | hook: For the version of me that kept going when nobody was watching | lyric: What do I do / to outgrow you?
+- 2026-12-03 | naya-instagram | seed 279 | twinsuns | hook: Rock bottom looks different when you know it's only the beginning | lyric: When I have more / It's less of you
+- 2026-12-03 | iceberg-tiktok | seed 283 | ringplanet | hook: Count to 3 | lyric: none
+- 2026-12-03 | kiiras-tiktok | seed 277 | hangar | hook: This is oddly satisfying | lyric: none
+- 2026-12-03 | kiiras-instagram | seed 280 | hangar | hook: Perfectly in sync | lyric: none
