@@ -6,3 +6,4 @@
 - 2026-12-02T17:42Z | daily post | skipped: no open brand campaign
 - 2026-12-03T02:41Z | daily post | skipped: no open brand campaign
 - 2026-12-03T12:55Z | campaign cuts | 5 cuts ready (seeds 275,279,283,277,280; break 17.5s->3s; seeds 281,288 rendered but unused, marked used)
+- 2026-12-03T17:42Z | daily post | skipped: no open brand campaign
