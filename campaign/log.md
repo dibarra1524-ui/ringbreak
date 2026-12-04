@@ -48,3 +48,8 @@
 - 2026-12-03 | iceberg-tiktok | seed 283 | ringplanet | hook: Count to 3 | lyric: none
 - 2026-12-03 | kiiras-tiktok | seed 277 | hangar | hook: This is oddly satisfying | lyric: none
 - 2026-12-03 | kiiras-instagram | seed 280 | hangar | hook: Perfectly in sync | lyric: none
+- 2026-12-04 | naya-tiktok | seed 290 | ringplanet | hook: Nobody saw the beginning of my glow-up | lyric: Good things ignored / Tend to want more
+- 2026-12-04 | naya-instagram | seed 295 | hangar | hook: For anyone quietly rebuilding their life | lyric: I might hit record
+- 2026-12-04 | iceberg-tiktok | seed 289 | hangar | hook: 4,000 balls vs one ring | lyric: none
+- 2026-12-04 | kiiras-tiktok | seed 296 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-04 | kiiras-instagram | seed 297 | hangar | hook: Watch it until the end | lyric: none
