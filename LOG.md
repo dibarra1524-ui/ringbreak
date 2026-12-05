@@ -11,3 +11,4 @@
 - 2026-12-04T12:50Z | campaign cuts | 5 cuts ready (seeds 290,295,289,296,297; break 17.5s->3s; seed 294 rendered but unused, marked used; only 1 fresh Naya hook left in the 7-hook pool, B reused the oldest)
 - 2026-12-04T17:41Z | daily post | skipped: no open brand campaign
 - 2026-12-05T02:41Z | daily post | skipped: no open brand campaign
+- 2026-12-05T12:49Z | campaign cuts | 5 cuts ready (seeds 299,300,301,304,305; break 17.5s->3s; Naya hook+lyric pools exhausted, B and both lyrics reuse the oldest)

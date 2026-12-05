@@ -53,3 +53,8 @@
 - 2026-12-04 | iceberg-tiktok | seed 289 | hangar | hook: 4,000 balls vs one ring | lyric: none
 - 2026-12-04 | kiiras-tiktok | seed 296 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-04 | kiiras-instagram | seed 297 | hangar | hook: Watch it until the end | lyric: none
+- 2026-12-05 | naya-tiktok | seed 299 | ringplanet | hook: When you grow in silence but the camera sees everything | lyric: Nobody got me
+- 2026-12-05 | naya-instagram | seed 300 | hangar | hook: POV: you finally outgrow what kept you small | lyric: Nobody but this camera
+- 2026-12-05 | iceberg-tiktok | seed 301 | twinsuns | hook: Watch the ring | lyric: none
+- 2026-12-05 | kiiras-tiktok | seed 304 | ringplanet | hook: Don't blink | lyric: none
+- 2026-12-05 | kiiras-instagram | seed 305 | hangar | hook: Wait for the ring | lyric: none
