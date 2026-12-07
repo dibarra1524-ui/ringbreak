@@ -63,3 +63,8 @@
 - 2026-12-06 | iceberg-tiktok | seed 313 | twinsuns | hook: Wait for it... | lyric: none
 - 2026-12-06 | kiiras-tiktok | seed 312 | ringplanet | hook: This is oddly satisfying | lyric: none
 - 2026-12-06 | kiiras-instagram | seed 311 | hangar | hook: Perfectly in sync | lyric: none
+- 2026-12-07 | naya-tiktok | seed 330 | ringplanet | hook: Rock bottom looks different when you know it's only the beginning | lyric: Good things ignored / Tend to want more
+- 2026-12-07 | naya-instagram | seed 337 | hangar | hook: Nobody saw the beginning of my glow-up | lyric: I might hit record
+- 2026-12-07 | iceberg-tiktok | seed 344 | twinsuns | hook: Physics said no | lyric: none
+- 2026-12-07 | kiiras-tiktok | seed 331 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-07 | kiiras-instagram | seed 339 | hangar | hook: Watch it until the end | lyric: none
