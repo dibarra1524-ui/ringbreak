@@ -68,3 +68,8 @@
 - 2026-12-07 | iceberg-tiktok | seed 344 | twinsuns | hook: Physics said no | lyric: none
 - 2026-12-07 | kiiras-tiktok | seed 331 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-07 | kiiras-instagram | seed 339 | hangar | hook: Watch it until the end | lyric: none
+- 2026-12-08 | naya-tiktok | seed 345 | ringplanet | hook: For anyone quietly rebuilding their life | lyric: Nobody got me
+- 2026-12-08 | naya-instagram | seed 347 | hangar | hook: When you grow in silence but the camera sees everything | lyric: Nobody but this camera
+- 2026-12-08 | iceberg-tiktok | seed 346 | twinsuns | hook: Count to 3 | lyric: none
+- 2026-12-08 | kiiras-tiktok | seed 349 | ringplanet | hook: Wait for the ring | lyric: none
+- 2026-12-08 | kiiras-instagram | seed 348 | twinsuns | hook: Don't blink | lyric: none
