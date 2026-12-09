@@ -73,3 +73,8 @@
 - 2026-12-08 | iceberg-tiktok | seed 346 | twinsuns | hook: Count to 3 | lyric: none
 - 2026-12-08 | kiiras-tiktok | seed 349 | ringplanet | hook: Wait for the ring | lyric: none
 - 2026-12-08 | kiiras-instagram | seed 348 | twinsuns | hook: Don't blink | lyric: none
+- 2026-12-09 | naya-tiktok | seed 359 | ringplanet | hook: POV: you finally outgrow what kept you small | lyric: What do I do / to outgrow you?
+- 2026-12-09 | naya-instagram | seed 350 | hangar | hook: POV: documenting rock bottom because one day it'll be the before | lyric: When I have more / It's less of you
+- 2026-12-09 | iceberg-tiktok | seed 358 | twinsuns | hook: This should not be possible | lyric: none
+- 2026-12-09 | kiiras-tiktok | seed 362 | ringplanet | hook: Perfectly in sync | lyric: none
+- 2026-12-09 | kiiras-instagram | seed 351 | hangar | hook: This is oddly satisfying | lyric: none
