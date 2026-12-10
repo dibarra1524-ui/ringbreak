@@ -78,3 +78,8 @@
 - 2026-12-09 | iceberg-tiktok | seed 358 | twinsuns | hook: This should not be possible | lyric: none
 - 2026-12-09 | kiiras-tiktok | seed 362 | ringplanet | hook: Perfectly in sync | lyric: none
 - 2026-12-09 | kiiras-instagram | seed 351 | hangar | hook: This is oddly satisfying | lyric: none
+- 2026-12-10 | naya-tiktok | seed 378 | ringplanet | hook: For the version of me that kept going when nobody was watching | lyric: Good things ignored / Tend to want more
+- 2026-12-10 | naya-instagram | seed 363 | hangar | hook: Rock bottom looks different when you know it's only the beginning | lyric: I might hit record
+- 2026-12-10 | iceberg-tiktok | seed 369 | twinsuns | hook: Watch the ring | lyric: none
+- 2026-12-10 | kiiras-tiktok | seed 364 | hangar | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-10 | kiiras-instagram | seed 379 | twinsuns | hook: Watch it until the end | lyric: none
