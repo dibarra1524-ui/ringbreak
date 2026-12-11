@@ -83,3 +83,8 @@
 - 2026-12-10 | iceberg-tiktok | seed 369 | twinsuns | hook: Watch the ring | lyric: none
 - 2026-12-10 | kiiras-tiktok | seed 364 | hangar | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-10 | kiiras-instagram | seed 379 | twinsuns | hook: Watch it until the end | lyric: none
+- 2026-12-11 | naya-tiktok | seed 391 | ringplanet | hook: Nobody saw the beginning of my glow-up | lyric: Nobody got me
+- 2026-12-11 | naya-instagram | seed 380 | hangar | hook: For anyone quietly rebuilding their life | lyric: Nobody but this camera
+- 2026-12-11 | iceberg-tiktok | seed 387 | twinsuns | hook: Wait for it... | lyric: none
+- 2026-12-11 | kiiras-tiktok | seed 382 | hangar | hook: Wait for the ring | lyric: none
+- 2026-12-11 | kiiras-instagram | seed 393 | twinsuns | hook: Don't blink | lyric: none
