@@ -88,3 +88,8 @@
 - 2026-12-11 | iceberg-tiktok | seed 387 | twinsuns | hook: Wait for it... | lyric: none
 - 2026-12-11 | kiiras-tiktok | seed 382 | hangar | hook: Wait for the ring | lyric: none
 - 2026-12-11 | kiiras-instagram | seed 393 | twinsuns | hook: Don't blink | lyric: none
+- 2026-12-12 | naya-tiktok | seed 395 | ringplanet | hook: When you grow in silence but the camera sees everything | lyric: What do I do / to outgrow you?
+- 2026-12-12 | naya-instagram | seed 394 | hangar | hook: POV: you finally outgrow what kept you small | lyric: When I have more / It's less of you
+- 2026-12-12 | iceberg-tiktok | seed 403 | twinsuns | hook: Physics said no | lyric: none
+- 2026-12-12 | kiiras-tiktok | seed 397 | hangar | hook: Perfectly in sync | lyric: none
+- 2026-12-12 | kiiras-instagram | seed 398 | ringplanet | hook: This is oddly satisfying | lyric: none
