@@ -93,3 +93,8 @@
 - 2026-12-12 | iceberg-tiktok | seed 403 | twinsuns | hook: Physics said no | lyric: none
 - 2026-12-12 | kiiras-tiktok | seed 397 | hangar | hook: Perfectly in sync | lyric: none
 - 2026-12-12 | kiiras-instagram | seed 398 | ringplanet | hook: This is oddly satisfying | lyric: none
+- 2026-12-13 | naya-tiktok | seed 407 | ringplanet | hook: POV: documenting rock bottom because one day it'll be the before | lyric: Good things ignored / Tend to want more
+- 2026-12-13 | naya-instagram | seed 410 | hangar | hook: For the version of me that kept going when nobody was watching | lyric: I might hit record
+- 2026-12-13 | iceberg-tiktok | seed 413 | twinsuns | hook: Count to 3 | lyric: none
+- 2026-12-13 | kiiras-tiktok | seed 412 | hangar | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-13 | kiiras-instagram | seed 408 | ringplanet | hook: Watch it until the end | lyric: none
