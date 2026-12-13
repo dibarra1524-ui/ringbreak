@@ -1,6 +1,6 @@
 # What the Ringbreak formula has learned
 
-Posts in history: 37. Posts with usable numbers: 36. Random-try rate right now: 17%.
+Posts in history: 38. Posts with usable numbers: 36. Random-try rate right now: 17%.
 
 Lift = how far a post scored above or below its neighbours. Positive is good.
 
@@ -8,108 +8,108 @@ Lift = how far a post scored above or below its neighbours. Positive is good.
 
 | option | evidence | lift |
 |---|---|---|
-| pent | 3.9 | +0.13 |
-| square | 7.7 | +0.06 |
+| pent | 3.8 | +0.13 |
+| square | 7.6 | +0.06 |
 | oct | 3.9 | -0.26 |
-| hex | 2.1 | -0.39 |
+| hex | 2.0 | -0.39 |
 
 ## spin
 
 | option | evidence | lift |
 |---|---|---|
-| -1 | 11.1 | +0.15 |
+| -1 | 10.9 | +0.15 |
 
 ## angle
 
 | option | evidence | lift |
 |---|---|---|
-| 0 | 10.7 | -0.07 |
-| 90 | 9.1 | -0.18 |
+| 0 | 10.5 | -0.07 |
+| 90 | 8.9 | -0.18 |
 
 ## palette
 
 | option | evidence | lift |
 |---|---|---|
 | fire | 4.6 | +0.32 |
-| pastel | 6.2 | -0.12 |
-| candy | 6.1 | -0.14 |
-| neon | 4.6 | -0.35 |
-| ice | 2.9 | -0.83 |
+| pastel | 6.1 | -0.12 |
+| candy | 6.0 | -0.14 |
+| neon | 4.5 | -0.34 |
+| ice | 2.8 | -0.83 |
 
 ## bg
 
 | option | evidence | lift |
 |---|---|---|
-| hangar | 2.4 | +1.26 |
-| ballpark | 3.5 | +1.06 |
+| hangar | 2.3 | +1.26 |
+| ballpark | 3.4 | +1.05 |
 | ringplanet | 3.9 | +0.74 |
-| twinsuns | 1.7 | +0.21 |
+| twinsuns | 1.6 | +0.21 |
 
 ## fx
 
 | option | evidence | lift |
 |---|---|---|
-| trail | 7.9 | +0.14 |
-| glow | 11.1 | -0.42 |
+| trail | 7.7 | +0.14 |
+| glow | 10.9 | -0.42 |
 
 ## ball
 
 | option | evidence | lift |
 |---|---|---|
-| hollow | 8.9 | +0.08 |
-| shine | 13.7 | -0.52 |
+| hollow | 8.7 | +0.08 |
+| shine | 13.5 | -0.52 |
 
 ## ball_r
 
 | option | evidence | lift |
 |---|---|---|
-| 10.5 | 14.6 | -0.05 |
-| 9.0 | 9.1 | -0.71 |
+| 10.5 | 14.4 | -0.05 |
+| 9.0 | 8.9 | -0.71 |
 
 ## mult
 
 | option | evidence | lift |
 |---|---|---|
-| 8 | 7.2 | -0.01 |
-| 10 | 14.0 | -0.54 |
+| 8 | 7.1 | -0.01 |
+| 10 | 13.8 | -0.54 |
 
 ## shake
 
 | option | evidence | lift |
 |---|---|---|
-| 0 | 14.9 | -0.10 |
-| 1 | 11.9 | -0.61 |
+| 0 | 14.7 | -0.10 |
+| 1 | 11.7 | -0.61 |
 
 ## counter
 
 | option | evidence | lift |
 |---|---|---|
-| 1 | 8.2 | -0.17 |
-| 0 | 18.6 | -0.40 |
+| 1 | 8.1 | -0.17 |
+| 0 | 18.2 | -0.40 |
 
 ## sound
 
 | option | evidence | lift |
 |---|---|---|
-| classic | 18.0 | -0.18 |
+| classic | 17.7 | -0.18 |
 
 ## field
 
 | option | evidence | lift |
 |---|---|---|
-| pull | 11.0 | +0.24 |
+| pull | 10.9 | +0.24 |
 
 ## pegs
 
 | option | evidence | lift |
 |---|---|---|
-| none | 13.6 | +0.38 |
+| none | 13.4 | +0.38 |
 
 ## bounce
 
 | option | evidence | lift |
 |---|---|---|
-| normal | 19.0 | +0.01 |
+| normal | 18.7 | +0.01 |
 
 ## hook
 
@@ -117,18 +117,18 @@ Lift = how far a post scored above or below its neighbours. Positive is good.
 |---|---|---|
 | 1. {m}. {mm}. Then chaos. | 2.4 | +0.87 |
 | Watch it until the end. | 2.3 | +0.43 |
-| Guess how many balls before it breaks. | 1.6 | +0.34 |
+| Guess how many balls before it breaks. | 1.6 | +0.33 |
 | One ball. {m}x every crush. | 0.0 | +0.00 |
 | It multiplies until the ring gives up. | 0.0 | +0.00 |
 | Don't blink at the end. | 0.0 | +0.00 |
 | Loop it. You won't find the cut. | 1.3 | -0.00 |
-| One ball in. Thousands out. | 2.1 | -0.50 |
+| One ball in. Thousands out. | 2.0 | -0.49 |
 
 ## ask
 
 | option | evidence | lift |
 |---|---|---|
-| How many balls do you think made it out? | 3.3 | -0.80 |
+| How many balls do you think made it out? | 3.2 | -0.80 |
 
 ## Posts
 
