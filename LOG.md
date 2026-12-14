@@ -41,3 +41,4 @@
 - 2026-12-13T19:15Z | daily post | video 039 posted (regular)
 - 2026-12-14T02:43Z | daily post | video 040 rendered+pushed, NOT posted: Windsor reads paused (Free plan 1 account, 4 connected) - task says stop after step 6 on plan problem
 - 2026-12-14T12:53Z | campaign cuts | 5 cuts ready (seeds 442,440,441,443,447; break 17.5s->3s; seeds 446,449 rendered but unused, marked used; Naya pools exhausted: B hook and both lyrics reuse the oldest)
+- 2026-12-14T17:43Z | daily post | video 041 rendered+pushed, NOT posted: Windsor reads paused (Free plan 1 account, 4 connected) - task says stop after step 6 on plan problem; 040 also still unposted
