@@ -98,3 +98,8 @@
 - 2026-12-13 | iceberg-tiktok | seed 413 | twinsuns | hook: Count to 3 | lyric: none
 - 2026-12-13 | kiiras-tiktok | seed 412 | hangar | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-13 | kiiras-instagram | seed 408 | ringplanet | hook: Watch it until the end | lyric: none
+- 2026-12-14 | naya-tiktok | seed 442 | ringplanet | hook: Rock bottom looks different when you know it's only the beginning | lyric: Nobody got me
+- 2026-12-14 | naya-instagram | seed 440 | hangar | hook: Nobody saw the beginning of my glow-up | lyric: Nobody but this camera
+- 2026-12-14 | iceberg-tiktok | seed 441 | twinsuns | hook: This should not be possible | lyric: none
+- 2026-12-14 | kiiras-tiktok | seed 443 | ballpark | hook: Wait for the ring | lyric: none
+- 2026-12-14 | kiiras-instagram | seed 447 | hangar | hook: Don't blink | lyric: none
