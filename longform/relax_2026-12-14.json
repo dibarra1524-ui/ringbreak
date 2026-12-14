@@ -1,0 +1,66 @@
+{
+ "file": "longform/relax_2026-12-14.mp4",
+ "seconds": 3520,
+ "loops": [
+  {
+   "seed": 417,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 418,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 421,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 427,
+   "bg": "twinsuns",
+   "repeats": 11
+  },
+  {
+   "seed": 429,
+   "bg": "ringplanet",
+   "repeats": 11
+  },
+  {
+   "seed": 430,
+   "bg": "twinsuns",
+   "repeats": 11
+  },
+  {
+   "seed": 431,
+   "bg": "ballpark",
+   "repeats": 11
+  },
+  {
+   "seed": 432,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 433,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 434,
+   "bg": "hangar",
+   "repeats": 11
+  },
+  {
+   "seed": 435,
+   "bg": "twinsuns",
+   "repeats": 11
+  },
+  {
+   "seed": 436,
+   "bg": "ballpark",
+   "repeats": 11
+  }
+ ]
+}
