@@ -39,3 +39,4 @@
 - 2026-12-13T17:41Z | daily post | skipped: no open brand campaign
 - 2026-12-13T19:14Z | daily post | video 038 posted (regular)
 - 2026-12-13T19:15Z | daily post | video 039 posted (regular)
+- 2026-12-14T02:43Z | daily post | video 040 rendered+pushed, NOT posted: Windsor reads paused (Free plan 1 account, 4 connected) - task says stop after step 6 on plan problem
