@@ -103,3 +103,8 @@
 - 2026-12-14 | iceberg-tiktok | seed 441 | twinsuns | hook: This should not be possible | lyric: none
 - 2026-12-14 | kiiras-tiktok | seed 443 | ballpark | hook: Wait for the ring | lyric: none
 - 2026-12-14 | kiiras-instagram | seed 447 | hangar | hook: Don't blink | lyric: none
+- 2026-12-15 | naya-tiktok | seed 458 | ballpark | hook: For anyone quietly rebuilding their life | lyric: What do I do / to outgrow you?
+- 2026-12-15 | naya-instagram | seed 455 | hangar | hook: When you grow in silence but the camera sees everything | lyric: When I have more / It's less of you
+- 2026-12-15 | iceberg-tiktok | seed 461 | ringplanet | hook: 4,000 balls vs one ring | lyric: none
+- 2026-12-15 | kiiras-tiktok | seed 463 | hangar | hook: This is oddly satisfying | lyric: none
+- 2026-12-15 | kiiras-instagram | seed 456 | ballpark | hook: Perfectly in sync | lyric: none
