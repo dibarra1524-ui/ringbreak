@@ -108,3 +108,8 @@
 - 2026-12-15 | iceberg-tiktok | seed 461 | ringplanet | hook: 4,000 balls vs one ring | lyric: none
 - 2026-12-15 | kiiras-tiktok | seed 463 | hangar | hook: This is oddly satisfying | lyric: none
 - 2026-12-15 | kiiras-instagram | seed 456 | ballpark | hook: Perfectly in sync | lyric: none
+- 2026-12-16 | naya-tiktok | seed 474 | twinsuns | hook: POV: you finally outgrow what kept you small | lyric: Good things ignored / Tend to want more
+- 2026-12-16 | naya-instagram | seed 475 | hangar | hook: POV: documenting rock bottom because one day it'll be the before | lyric: I might hit record
+- 2026-12-16 | iceberg-tiktok | seed 469 | ballpark | hook: Watch the ring | lyric: none
+- 2026-12-16 | kiiras-tiktok | seed 472 | hangar | hook: Watch it until the end | lyric: none
+- 2026-12-16 | kiiras-instagram | seed 471 | ballpark | hook: 1. 8. 64. Then chaos. | lyric: none
