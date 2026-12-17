@@ -113,3 +113,8 @@
 - 2026-12-16 | iceberg-tiktok | seed 469 | ballpark | hook: Watch the ring | lyric: none
 - 2026-12-16 | kiiras-tiktok | seed 472 | hangar | hook: Watch it until the end | lyric: none
 - 2026-12-16 | kiiras-instagram | seed 471 | ballpark | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-17 | naya-tiktok | seed 485 | ringplanet | hook: For the version of me that kept going when nobody was watching | lyric: Nobody got me
+- 2026-12-17 | naya-instagram | seed 480 | hangar | hook: Rock bottom looks different when you know it's only the beginning | lyric: Nobody but this camera
+- 2026-12-17 | iceberg-tiktok | seed 487 | ballpark | hook: Wait for it... | lyric: none
+- 2026-12-17 | kiiras-tiktok | seed 486 | hangar | hook: Wait for the ring | lyric: none
+- 2026-12-17 | kiiras-instagram | seed 489 | ballpark | hook: Don't blink | lyric: none
