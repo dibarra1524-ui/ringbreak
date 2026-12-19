@@ -123,3 +123,8 @@
 - 2026-12-18 | iceberg-tiktok | seed 496 | ballpark | hook: Count to 3 | lyric: none
 - 2026-12-18 | kiiras-tiktok | seed 502 | ringplanet | hook: Perfectly in sync | lyric: none
 - 2026-12-18 | kiiras-instagram | seed 499 | twinsuns | hook: This is oddly satisfying | lyric: none
+- 2026-12-19 | naya-tiktok | seed 513 | twinsuns | hook: When you grow in silence but the camera sees everything | lyric: Good things ignored / Tend to want more
+- 2026-12-19 | naya-instagram | seed 512 | hangar | hook: POV: you finally outgrow what kept you small | lyric: I might hit record
+- 2026-12-19 | iceberg-tiktok | seed 509 | ballpark | hook: Physics said no | lyric: none
+- 2026-12-19 | kiiras-tiktok | seed 511 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-19 | kiiras-instagram | seed 515 | twinsuns | hook: Watch it until the end | lyric: none
