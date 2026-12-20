@@ -1977,6 +1977,35 @@
    },
    "file": "videos/052-crusher-seed519-rot6.mp4",
    "media_id": null
+  },
+  {
+   "n": 53,
+   "seed": 556,
+   "rot": 7,
+   "recipe": {
+    "arena": "oct",
+    "spin": -1,
+    "angle": 90,
+    "palette": "fire",
+    "bg": "ringplanet",
+    "fx": "trail",
+    "ball": "hollow",
+    "ball_r": 10.5,
+    "mult": 10,
+    "shake": 0,
+    "counter": 0,
+    "sound": "classic",
+    "field": "pull",
+    "pegs": "none",
+    "bounce": "normal",
+    "hook": 16,
+    "ask": 0,
+    "force": 0.92,
+    "pull": 2.29,
+    "assist": 1.31
+   },
+   "file": "videos/053-crusher-seed556-rot7.mp4",
+   "media_id": null
   }
  ]
 }
