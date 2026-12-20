@@ -128,3 +128,8 @@
 - 2026-12-19 | iceberg-tiktok | seed 509 | ballpark | hook: Physics said no | lyric: none
 - 2026-12-19 | kiiras-tiktok | seed 511 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-19 | kiiras-instagram | seed 515 | twinsuns | hook: Watch it until the end | lyric: none
+- 2026-12-20 | naya-tiktok | seed 521 | hangar | hook: POV: documenting rock bottom because one day it'll be the before | lyric: Nobody got me
+- 2026-12-20 | naya-instagram | seed 526 | ringplanet | hook: For the version of me that kept going when nobody was watching | lyric: Nobody but this camera
+- 2026-12-20 | iceberg-tiktok | seed 530 | ballpark | hook: 4,000 balls vs one ring | lyric: none
+- 2026-12-20 | kiiras-tiktok | seed 525 | ringplanet | hook: Wait for the ring | lyric: none
+- 2026-12-20 | kiiras-instagram | seed 523 | hangar | hook: Don't blink | lyric: none
