@@ -133,3 +133,8 @@
 - 2026-12-20 | iceberg-tiktok | seed 530 | ballpark | hook: 4,000 balls vs one ring | lyric: none
 - 2026-12-20 | kiiras-tiktok | seed 525 | ringplanet | hook: Wait for the ring | lyric: none
 - 2026-12-20 | kiiras-instagram | seed 523 | hangar | hook: Don't blink | lyric: none
+- 2026-12-21 | naya-tiktok | seed 563 | twinsuns | hook: Rock bottom looks different when you know it's only the beginning | lyric: What do I do / to outgrow you?
+- 2026-12-21 | naya-instagram | seed 570 | ringplanet | hook: Nobody saw the beginning of my glow-up | lyric: When I have more / It's less of you
+- 2026-12-21 | iceberg-tiktok | seed 560 | ballpark | hook: This should not be possible | lyric: none
+- 2026-12-21 | kiiras-tiktok | seed 571 | ringplanet | hook: Perfectly in sync | lyric: none
+- 2026-12-21 | kiiras-instagram | seed 566 | ballpark | hook: This is oddly satisfying | lyric: none
