@@ -138,3 +138,8 @@
 - 2026-12-21 | iceberg-tiktok | seed 560 | ballpark | hook: This should not be possible | lyric: none
 - 2026-12-21 | kiiras-tiktok | seed 571 | ringplanet | hook: Perfectly in sync | lyric: none
 - 2026-12-21 | kiiras-instagram | seed 566 | ballpark | hook: This is oddly satisfying | lyric: none
+- 2026-12-22 | naya-tiktok | seed 575 | hangar | hook: For anyone quietly rebuilding their life | lyric: Good things ignored / Tend to want more
+- 2026-12-22 | naya-instagram | seed 583 | ballpark | hook: When you grow in silence but the camera sees everything | lyric: I might hit record
+- 2026-12-22 | iceberg-tiktok | seed 582 | ballpark | hook: Watch the ring | lyric: none
+- 2026-12-22 | kiiras-tiktok | seed 586 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-22 | kiiras-instagram | seed 589 | twinsuns | hook: Watch it until the end | lyric: none
