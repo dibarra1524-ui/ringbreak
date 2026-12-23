@@ -143,3 +143,8 @@
 - 2026-12-22 | iceberg-tiktok | seed 582 | ballpark | hook: Watch the ring | lyric: none
 - 2026-12-22 | kiiras-tiktok | seed 586 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-22 | kiiras-instagram | seed 589 | twinsuns | hook: Watch it until the end | lyric: none
+- 2026-12-23 | naya-tiktok | seed 594 | ringplanet | hook: POV: you finally outgrow what kept you small | lyric: Nobody got me
+- 2026-12-23 | naya-instagram | seed 595 | twinsuns | hook: POV: documenting rock bottom because one day it'll be the before | lyric: Nobody but this camera
+- 2026-12-23 | iceberg-tiktok | seed 600 | ballpark | hook: Wait for it... | lyric: none
+- 2026-12-23 | kiiras-tiktok | seed 599 | ringplanet | hook: Wait for the ring | lyric: none
+- 2026-12-23 | kiiras-instagram | seed 596 | twinsuns | hook: Don't blink | lyric: none
