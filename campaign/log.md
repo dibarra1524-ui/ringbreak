@@ -153,3 +153,8 @@
 - 2026-12-24 | iceberg-tiktok | seed 609 | ballpark | hook: Count to 3 | lyric: none
 - 2026-12-24 | kiiras-tiktok | seed 608 | twinsuns | hook: Perfectly in sync | lyric: none
 - 2026-12-24 | kiiras-instagram | seed 619 | ringplanet | hook: This is oddly satisfying | lyric: none
+- 2026-12-25 | naya-tiktok | seed 628 | hangar | hook: Nobody saw the beginning of my glow-up | lyric: Good things ignored / Tend to want more
+- 2026-12-25 | naya-instagram | seed 626 | ringplanet | hook: For anyone quietly rebuilding their life | lyric: I might hit record
+- 2026-12-25 | iceberg-tiktok | seed 625 | ballpark | hook: Physics said no | lyric: none
+- 2026-12-25 | kiiras-tiktok | seed 633 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
+- 2026-12-25 | kiiras-instagram | seed 634 | hangar | hook: Watch it until the end | lyric: none
