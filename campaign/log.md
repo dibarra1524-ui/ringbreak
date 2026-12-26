@@ -158,3 +158,8 @@
 - 2026-12-25 | iceberg-tiktok | seed 625 | ballpark | hook: Physics said no | lyric: none
 - 2026-12-25 | kiiras-tiktok | seed 633 | ringplanet | hook: 1. 8. 64. Then chaos. | lyric: none
 - 2026-12-25 | kiiras-instagram | seed 634 | hangar | hook: Watch it until the end | lyric: none
+- 2026-12-26 | naya-tiktok | seed 649 | hangar | hook: When you grow in silence but the camera sees everything | lyric: Nobody but this camera
+- 2026-12-26 | naya-instagram | seed 646 | ballpark | hook: POV: you finally outgrow what kept you small | lyric: Nobody got me
+- 2026-12-26 | iceberg-tiktok | seed 642 | twinsuns | hook: This should not be possible | lyric: none
+- 2026-12-26 | kiiras-tiktok | seed 653 | ringplanet | hook: Don't blink | lyric: none
+- 2026-12-26 | kiiras-instagram | seed 647 | twinsuns | hook: Wait for the ring | lyric: none
